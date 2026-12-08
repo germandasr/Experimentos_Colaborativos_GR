@@ -1,0 +1,239 @@
+         used (Mb) gc trigger (Mb) max used (Mb)
+Ncells 300452 16.1     707688 37.8   492895 26.4
+Vcells 521873  4.0    8388608 64.0  1973881 15.1
+Loading required package: R.oo
+Loading required package: R.methodsS3
+R.methodsS3 v1.8.2 (2022-06-13 22:00:14 UTC) successfully loaded. See ?R.methodsS3 for help.
+R.oo v1.27.1 (2025-05-02 21:00:05 UTC) successfully loaded. See ?R.oo for help.
+
+Attaching package: ‘R.oo’
+
+The following object is masked from ‘package:R.methodsS3’:
+
+    throw
+
+The following objects are masked from ‘package:methods’:
+
+    getClasses, getMethods
+
+The following objects are masked from ‘package:base’:
+
+    attach, detach, load, save
+
+R.utils v2.13.0 (2025-02-24 21:20:02 UTC) successfully loaded. See ?R.utils for help.
+
+Attaching package: ‘R.utils’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+The following objects are masked from ‘package:base’:
+
+    cat, commandArgs, getOption, isOpen, nullfile, parse, use, warnings
+
+Uso: /home/germa/Competencia_2/datasets/competencia_02.csv 
+Meses: 201901, 201902, 201903, 201904, 201905, 201906, 201907, 201908, 201909, 201910, 201911, 201912, 202001, 202002, 202003, 202004, 202005, 202006, 202007, 202008, 202009, 202010, 202011, 202012, 202101, 202102, 202103, 202104, 202105, 202106 | 4378500 filas x 155 columnas
+Variables pasadas a NA por mes: 95 
+    foto_mes                           variable  filas
+       <int>                             <char>  <int>
+ 1:   201904  ctarjeta_visa_debitos_automaticos 126116
+ 2:   201904 mttarjeta_visa_debitos_automaticos 126116
+ 3:   201905                      mrentabilidad 126763
+ 4:   201905               mrentabilidad_annual 126763
+ 5:   201905                        mcomisiones 126763
+ 6:   201905                    mactivos_margen 126763
+ 7:   201905                    mpasivos_margen 126763
+ 8:   201905                  ccomisiones_otras 126763
+ 9:   201905                  mcomisiones_otras 126763
+10:   201910                      mrentabilidad 135633
+11:   201910               mrentabilidad_annual 135633
+12:   201910                        mcomisiones 135633
+13:   201910                    mactivos_margen 135633
+14:   201910                    mpasivos_margen 135633
+15:   201910        ccajeros_propios_descuentos 135633
+16:   201910        mcajeros_propios_descuentos 135633
+17:   201910           ctarjeta_visa_descuentos 135633
+18:   201910           mtarjeta_visa_descuentos 135633
+19:   201910         ctarjeta_master_descuentos 135633
+20:   201910         mtarjeta_master_descuentos 135633
+21:   201910                  ccomisiones_otras 135633
+22:   201910                  mcomisiones_otras 135633
+23:   201910         chomebanking_transacciones 135633
+24:   202002        ccajeros_propios_descuentos 146184
+25:   202002        mcajeros_propios_descuentos 146184
+26:   202002           ctarjeta_visa_descuentos 146184
+27:   202002           mtarjeta_visa_descuentos 146184
+28:   202002         ctarjeta_master_descuentos 146184
+29:   202002         mtarjeta_master_descuentos 146184
+30:   202006                     active_quarter 152712
+31:   202006                           internet 152712
+32:   202006                      mrentabilidad 152712
+33:   202006               mrentabilidad_annual 152712
+34:   202006                        mcomisiones 152712
+35:   202006                    mactivos_margen 152712
+36:   202006                    mpasivos_margen 152712
+37:   202006                     mcuentas_saldo 152712
+38:   202006      ctarjeta_debito_transacciones 152712
+39:   202006                      mautoservicio 152712
+40:   202006        ctarjeta_visa_transacciones 152712
+41:   202006              mtarjeta_visa_consumo 152712
+42:   202006      ctarjeta_master_transacciones 152712
+43:   202006            mtarjeta_master_consumo 152712
+44:   202006        ccajeros_propios_descuentos 152712
+45:   202006        mcajeros_propios_descuentos 152712
+46:   202006           ctarjeta_visa_descuentos 152712
+47:   202006           mtarjeta_visa_descuentos 152712
+48:   202006         ctarjeta_master_descuentos 152712
+49:   202006         mtarjeta_master_descuentos 152712
+50:   202006                  ccomisiones_otras 152712
+51:   202006                  mcomisiones_otras 152712
+52:   202006           cextraccion_autoservicio 152712
+53:   202006           mextraccion_autoservicio 152712
+54:   202006               ccheques_depositados 152712
+55:   202006               mcheques_depositados 152712
+56:   202006                  ccheques_emitidos 152712
+57:   202006                  mcheques_emitidos 152712
+58:   202006    ccheques_depositados_rechazados 152712
+59:   202006    mcheques_depositados_rechazados 152712
+60:   202006       ccheques_emitidos_rechazados 152712
+61:   202006       mcheques_emitidos_rechazados 152712
+62:   202006                        tcallcenter 152712
+63:   202006          ccallcenter_transacciones 152712
+64:   202006                       thomebanking 152712
+65:   202006         chomebanking_transacciones 152712
+66:   202006               ccajas_transacciones 152712
+67:   202006                   ccajas_consultas 152712
+68:   202006                   ccajas_depositos 152712
+69:   202006                ccajas_extracciones 152712
+70:   202006                       ccajas_otras 152712
+71:   202006                           catm_trx 152712
+72:   202006                               matm 152712
+73:   202006                     catm_trx_other 152712
+74:   202006                         matm_other 152712
+75:   202006                        tmobile_app 152712
+76:   202006                    cmobile_app_trx 152712
+77:   202009        ccajeros_propios_descuentos 157519
+78:   202009        mcajeros_propios_descuentos 157519
+79:   202009           ctarjeta_visa_descuentos 157519
+80:   202009           mtarjeta_visa_descuentos 157519
+81:   202009         ctarjeta_master_descuentos 157519
+82:   202009         mtarjeta_master_descuentos 157519
+83:   202010        ccajeros_propios_descuentos 158941
+84:   202010        mcajeros_propios_descuentos 158941
+85:   202010           ctarjeta_visa_descuentos 158941
+86:   202010           mtarjeta_visa_descuentos 158941
+87:   202010         ctarjeta_master_descuentos 158941
+88:   202010         mtarjeta_master_descuentos 158941
+89:   202102        ccajeros_propios_descuentos 161919
+90:   202102        mcajeros_propios_descuentos 161919
+91:   202102           ctarjeta_visa_descuentos 161919
+92:   202102           mtarjeta_visa_descuentos 161919
+93:   202102         ctarjeta_master_descuentos 161919
+94:   202102         mtarjeta_master_descuentos 161919
+95:   202105                   ccajas_depositos 163768
+    foto_mes                           variable  filas
+       <int>                             <char>  <int>
+Lags y deltas para 152 variables
+Listo en 56.2 seg | 763 columnas
+Columnas para entrenar: 914 
+
+========== Exp_39 Fold 1 | train: 201902-202101 | test: 202103 ==========
+Aviso: lgb.importance() fallo para la semilla 736381 - R character strings are limited to 2^31-1 bytes 
+Fold 1 - Semilla 736381 lista en 26.41 min
+Aviso: lgb.importance() fallo para la semilla 445187 - R character strings are limited to 2^31-1 bytes 
+Fold 1 - Semilla 445187 lista en 26.33 min
+Aviso: lgb.importance() fallo para la semilla 755311 - R character strings are limited to 2^31-1 bytes 
+Fold 1 - Semilla 755311 lista en 26.01 min
+Aviso: lgb.importance() fallo para la semilla 339103 - R character strings are limited to 2^31-1 bytes 
+Fold 1 - Semilla 339103 lista en 26.22 min
+Aviso: lgb.importance() fallo para la semilla 892559 - R character strings are limited to 2^31-1 bytes 
+Fold 1 - Semilla 892559 lista en 26.11 min
+Aviso: lgb.importance() fallo para la semilla 925487 - R character strings are limited to 2^31-1 bytes 
+Fold 1 - Semilla 925487 lista en 26.07 min
+[tiempo] Fold 1 produccion_semillerio: 157.2 min
+
+================ Exp_39 Fold 1: train 201902-202101, test 202103 (walk-forward, hp fijos) ================
+Columnas para entrenar:         914 
+AUC en 202103 (ensamble):           0.93394 
+Hiperparametros FIJOS del fold:  num_iterations = 3660 | num_leaves = 1962 | min_sum_hessian_in_leaf = 0.0472 
+GANANCIA MAXIMA (ensamble):     382.992.500 
+CANTIDAD DE ENVIOS (maximo):    8473 
+Ganancia maxima por semilla:    media 381.530.417 | desvio 5.401.281 
+[tiempo] Fold 1 TOTAL: 277.5 min
+
+========== Exp_39 Fold 2 | train: 201903-202102 | test: 202104 ==========
+Aviso: lgb.importance() fallo para la semilla 736381 - R character strings are limited to 2^31-1 bytes 
+Fold 2 - Semilla 736381 lista en 26.78 min
+Aviso: lgb.importance() fallo para la semilla 445187 - R character strings are limited to 2^31-1 bytes 
+Fold 2 - Semilla 445187 lista en 26.32 min
+Aviso: lgb.importance() fallo para la semilla 755311 - R character strings are limited to 2^31-1 bytes 
+Fold 2 - Semilla 755311 lista en 26.28 min
+Aviso: lgb.importance() fallo para la semilla 339103 - R character strings are limited to 2^31-1 bytes 
+Fold 2 - Semilla 339103 lista en 26.04 min
+Aviso: lgb.importance() fallo para la semilla 892559 - R character strings are limited to 2^31-1 bytes 
+Fold 2 - Semilla 892559 lista en 26.36 min
+Aviso: lgb.importance() fallo para la semilla 925487 - R character strings are limited to 2^31-1 bytes 
+Fold 2 - Semilla 925487 lista en 26.92 min
+[tiempo] Fold 2 produccion_semillerio: 158.7 min
+
+================ Exp_39 Fold 2: train 201903-202102, test 202104 (walk-forward, hp fijos) ================
+Columnas para entrenar:         914 
+AUC en 202104 (ensamble):           0.93771 
+Hiperparametros FIJOS del fold:  num_iterations = 3880 | num_leaves = 1789 | min_sum_hessian_in_leaf = 0.0179 
+GANANCIA MAXIMA (ensamble):     579.507.500 
+CANTIDAD DE ENVIOS (maximo):    8407 
+Ganancia maxima por semilla:    media 578.439.583 | desvio 3.443.914 
+[tiempo] Fold 2 TOTAL: 277.1 min
+
+========== Exp_39 Fold 3 | train: 201904-202103 | test: 202105 ==========
+Fold 3 - Semilla 736381 lista en 23.37 min
+Fold 3 - Semilla 445187 lista en 22.57 min
+Fold 3 - Semilla 755311 lista en 26.99 min
+Fold 3 - Semilla 339103 lista en 26.92 min
+Fold 3 - Semilla 892559 lista en 27 min
+Fold 3 - Semilla 925487 lista en 26.61 min
+[tiempo] Fold 3 produccion_semillerio: 153.5 min
+
+================ Exp_39 Fold 3: train 201904-202103, test 202105 (walk-forward, hp fijos) ================
+Columnas para entrenar:         914 
+AUC en 202105 (ensamble):           0.93729 
+Hiperparametros FIJOS del fold:  num_iterations = 3361 | num_leaves = 972 | min_sum_hessian_in_leaf = 0.0101 
+GANANCIA MAXIMA (ensamble):     312.840.000 
+CANTIDAD DE ENVIOS (maximo):    10144 
+Ganancia maxima por semilla:    media 307.665.417 | desvio 3.876.599 
+[tiempo] Fold 3 TOTAL: 272.5 min
+
+========== Exp_39 Fold 4 | train: 201905-202104 | test: 202106 ==========
+Aviso: lgb.importance() fallo para la semilla 736381 - R character strings are limited to 2^31-1 bytes 
+Fold 4 - Semilla 736381 lista en 29.13 min
+Aviso: lgb.importance() fallo para la semilla 445187 - R character strings are limited to 2^31-1 bytes 
+Fold 4 - Semilla 445187 lista en 28.68 min
+Aviso: lgb.importance() fallo para la semilla 755311 - R character strings are limited to 2^31-1 bytes 
+Fold 4 - Semilla 755311 lista en 28.61 min
+Aviso: lgb.importance() fallo para la semilla 339103 - R character strings are limited to 2^31-1 bytes 
+Fold 4 - Semilla 339103 lista en 28.42 min
+Aviso: lgb.importance() fallo para la semilla 892559 - R character strings are limited to 2^31-1 bytes 
+Fold 4 - Semilla 892559 lista en 28.32 min
+Aviso: lgb.importance() fallo para la semilla 925487 - R character strings are limited to 2^31-1 bytes 
+Fold 4 - Semilla 925487 lista en 28.37 min
+[tiempo] Fold 4 produccion_semillerio: 171.5 min
+
+================ Exp_39 Fold 4: train 201905-202104, test 202106 (walk-forward, hp fijos) ================
+Columnas para entrenar:         914 
+AUC en 202106 (ensamble):           0.9314 
+Hiperparametros FIJOS del fold:  num_iterations = 3894 | num_leaves = 2045 | min_sum_hessian_in_leaf = 0.0976 
+GANANCIA MAXIMA (ensamble):     485.787.500 
+CANTIDAD DE ENVIOS (maximo):    13335 
+Ganancia maxima por semilla:    media 480.965.833 | desvio 7.430.756 
+[tiempo] Fold 4 TOTAL: 293.4 min
+There were 12 warnings (use warnings() to see them)
+
+===== RESUMEN WALK-FORWARD Exp_39 (4 folds, por separado) =====
+    fold mes_test ganancia_maxima envios_en_el_maximo  auc_test
+   <num>    <num>           <num>               <int>     <num>
+1:     1   202103       382992500                8473 0.9339355
+2:     2   202104       579507500                8407 0.9377103
+3:     3   202105       312840000               10144 0.9372919
+4:     4   202106       485787500               13335 0.9314032
+[tiempo] TOTAL Exp_39 (4 folds): 1233.9 min

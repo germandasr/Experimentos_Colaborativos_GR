@@ -1,0 +1,2 @@
+fold,mes_train_desde,mes_train_hasta,mes_test,columnas,auc_test,num_iterations,num_leaves,min_sum_hessian_in_leaf,ganancia_maxima,envios_en_el_maximo
+3,201904,202103,202105,914,0.933848859726237,3361,972,0.0101,301455000,7998
