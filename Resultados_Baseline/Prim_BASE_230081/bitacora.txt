@@ -1,0 +1,51 @@
+fecha	memLibre	mensaje
+20261122.131239	109.9	Dataset lectura
+20261122.131249	109.9	Data Quality
+20261122.131249	109.9	Feature Engineering Historico START
+20261122.131350	99.2	Feature Engineering Historico END
+20261122.131409	83.7	Training meses
+20261122.131409	83.7	Bayesian Optimization semillas
+20261122.131413	81.9	dtrain creado
+20261122.131424	75.9	validate_matrix creada
+20261122.131424	75.9	Bayesian Optimization configured
+20261122.131424	75.9	Bayesian Optimization START
+20261122.140613	109.9	Dataset lectura
+20261122.140622	109.9	Data Quality
+20261122.140622	109.9	Feature Engineering Historico START
+20261122.140723	99.3	Feature Engineering Historico END
+20261122.140742	78	Training meses
+20261122.140742	78	Bayesian Optimization semillas
+20261122.140745	74.1	dtrain creado
+20261122.140756	73.6	validate_matrix creada
+20261122.140756	73.6	Bayesian Optimization configured
+20261122.140756	73.6	Bayesian Optimization START
+20261122.151022	81.4	Bayesian Optimization  iter= 1
+20261122.151429	81.6	Bayesian Optimization  iter= 2
+20261122.160057	81.4	Bayesian Optimization  iter= 3
+20261122.162551	81.5	Bayesian Optimization  iter= 4
+20261122.171222	81.4	Bayesian Optimization  iter= 5
+20261122.171824	81.4	Bayesian Optimization  iter= 6
+20261122.173428	80.4	Bayesian Optimization  iter= 7
+20261122.181711	78.9	Bayesian Optimization  iter= 8
+20261122.194643	77.6	Bayesian Optimization  iter= 9
+20261122.210324	76.3	Bayesian Optimization  iter= 10
+20261122.211035	76.9	Bayesian Optimization  iter= 11
+20261122.213837	76	Bayesian Optimization  iter= 12
+20261122.213837	76.6	Bayesian Optimization END
+20261122.213843	85.7	Final Training housekeeping
+20261122.213843	85.7	Final Training semillas
+20261122.213843	85.7	Final Training START
+20261122.230308	87.4	Final Training  iter= 1
+20261123.002643	87.4	Final Training  iter= 2
+20261123.015018	87.4	Final Training  iter= 3
+20261123.031350	87.4	Final Training  iter= 4
+20261123.043909	87.4	Final Training  iter= 5
+20261123.060207	87.4	Final Training  iter= 6
+20261123.072654	87.2	Final Training  iter= 7
+20261123.084948	87.1	Final Training  iter= 8
+20261123.101224	87.2	Final Training  iter= 9
+20261123.113510	87.1	Final Training  iter= 10
+20261123.113511	87.1	Final Training END
+20261123.113512	87.1	Final Training Resultados Reportar
+20261123.113512	87.1	Final Training Resultados Cortes
+20261123.113512	87.1	DONE
